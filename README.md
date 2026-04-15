@@ -69,7 +69,16 @@ npm install
 
 ---
 
-### 3. Start Development Server
+### 3. Install Additional Dependencies
+
+```bash
+npm install recharts
+npm install lucide-react
+```
+
+---
+
+### 4. Start Development Server
 
 ```bash
 npm run dev
@@ -77,7 +86,7 @@ npm run dev
 
 ---
 
-### 4. Open in Browser
+### 5. Open in Browser
 
 ```
 http://localhost:3000
