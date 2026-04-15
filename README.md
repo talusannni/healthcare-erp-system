@@ -21,7 +21,7 @@ A modular healthcare management system designed to simulate real-world hospital 
 
 ## 📸 Preview
 
-![Alt text](screenshot.png)
+![Alt text](screenshot.PNG)
 
 Recommended:
 - Dashboard
